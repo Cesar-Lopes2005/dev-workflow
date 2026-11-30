@@ -34,7 +34,7 @@ flowchart LR
 | `skills/show-me/SKILL.md` | Mostra diffs, árvores, diagramas Mermaid, pseudocódigo ou HTML focado | Durante o plano ou sempre que um visual explicar melhor que texto |
 | `skills/no-slop-doc/SKILL.md` | Monta briefing para dominar o assunto, roteiro guiado e revisão anti-slop | Ao escrever documentação, alinhamentos ou atualizações para outras pessoas |
 | `skills/invalid-states/SKILL.md` | Revisa tipos, schemas, migrations e estado de UI em busca de estados impossíveis | Ao fim de uma sessão que criou ou mudou estruturas de dados |
-| `skills/sweep/SKILL.md` | Caça TODOs, planos, regras e notas desatualizados sem apagar nada sem prova | Ao fim de uma sessão ou quando quiser limpar documentação antiga |
+| `skills/sweep/SKILL.md` | Caça TODOs, planos, regras e notas desatualizados e poda histórico resolvido ou duplicação em documentos vivos, sem alterar nada sem prova ou aprovação | Ao fim de uma sessão, no fechamento do dia ou antes de commitar documentação |
 | `agents/sweep-verifier.md` | Subagente verificador somente leitura chamado pelo `sweep` para checar fatos sem viés | Instalado junto com a skill `sweep` |
 | `rules/CLAUDE.md` | Regras globais completas (fonte da verdade, postura, fluxo, comunicação, orquestração, commits, Linear e fim de sessão) | Base para `~/.claude/CLAUDE.md` no Claude Code |
 | `rules/AGENTS.md` | Regras globais enxutas (postura sobre prazos, fluxo de 3 fases e comunicação técnica clara) | Base para `~/.gemini/AGENTS.md` no Antigravity ou outros agentes |
@@ -114,7 +114,7 @@ Exemplos de como acionar o fluxo em uma tarefa real:
 - **Executar o plano aprovado**: `/dev-implement`
 - **Entender um fluxo ou arquitetura visualmente**: `/show-me`
 - **Preparar documentação ou mensagem para time ou cliente**: `/no-slop-doc`
-- **Revisar o que mudou ao fim da sessão**: `/invalid-states` e `/sweep`
+- **Revisar o que mudou ao fim da sessão ou no fechamento do dia**: `/invalid-states` e `/sweep` (escopos `sessao`, `fechamento` ou `projeto`)
 
 ## O que vale adaptar ao seu contexto
 
